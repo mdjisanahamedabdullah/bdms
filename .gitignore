@@ -1,0 +1,10 @@
+﻿target/
+dist/
+*.class
+*.jar
+db.properties
+src/main/resources/db.properties
+.idea/
+*.iml
+.vscode/
+.DS_Store

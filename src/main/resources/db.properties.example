@@ -1,0 +1,7 @@
+﻿# Database Configuration for BDMS (copy to src/main/resources/db.properties)
+db.host=localhost
+db.port=3306
+db.name=bdms_db
+db.user=root
+db.password=YOUR_PASSWORD_HERE
+db.url=jdbc:mysql://localhost:3306/bdms_db
